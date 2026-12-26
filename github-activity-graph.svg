@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="280" viewBox="0 0 820 280" role="img" aria-label="GitHub activity, last 31 days">
+<defs>
+<linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7AA2F7" stop-opacity="0.35"/><stop offset="100%" stop-color="#1A1B26" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="820" height="280" rx="12" fill="#1A1B26"/>
+<line x1="56" y1="232.0" x2="796" y2="232.0" stroke="#24283B" stroke-width="1"/>
+<text x="46" y="236.0" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11" fill="#565F89">0</text>
+<line x1="56" y1="144.0" x2="796" y2="144.0" stroke="#24283B" stroke-width="1"/>
+<text x="46" y="148.0" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11" fill="#565F89">10</text>
+<line x1="56" y1="56.0" x2="796" y2="56.0" stroke="#24283B" stroke-width="1"/>
+<text x="46" y="60.0" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11" fill="#565F89">20</text>
+<path d="M 56.0 205.6 C 60.1 198.3, 72.4 170.4, 80.7 161.6 C 88.9 152.8, 97.1 146.9, 105.3 152.8 C 113.6 158.7, 121.8 198.3, 130.0 196.8 C 138.2 195.3, 146.4 148.4, 154.7 144.0 C 162.9 139.6, 171.1 166.0, 179.3 170.4 C 187.6 174.8, 195.8 167.5, 204.0 170.4 C 212.2 173.3, 220.4 185.1, 228.7 188.0 C 236.9 190.9, 245.1 196.8, 253.3 188.0 C 261.6 179.2, 269.8 139.6, 278.0 135.2 C 286.2 130.8, 294.4 163.1, 302.7 161.6 C 310.9 160.1, 319.1 116.1, 327.3 126.4 C 335.6 136.7, 343.8 214.4, 352.0 223.2 C 360.2 232.0, 368.4 186.5, 376.7 179.2 C 384.9 171.9, 393.1 186.5, 401.3 179.2 C 409.6 171.9, 417.8 135.2, 426.0 135.2 C 434.2 135.2, 442.4 177.7, 450.7 179.2 C 458.9 180.7, 467.1 155.7, 475.3 144.0 C 483.6 132.3, 491.8 108.8, 500.0 108.8 C 508.2 108.8, 516.4 138.1, 524.7 144.0 C 532.9 149.9, 541.1 144.0, 549.3 144.0 C 557.6 144.0, 565.8 138.1, 574.0 144.0 C 582.2 149.9, 590.4 173.3, 598.7 179.2 C 606.9 185.1, 615.1 177.7, 623.3 179.2 C 631.6 180.7, 639.8 195.3, 648.0 188.0 C 656.2 180.7, 664.4 161.6, 672.7 135.2 C 680.9 108.8, 689.1 23.7, 697.3 29.6 C 705.6 35.5, 713.8 148.4, 722.0 170.4 C 730.2 192.4, 738.4 151.3, 746.7 161.6 C 754.9 171.9, 763.1 221.7, 771.3 232.0 C 779.6 242.3, 791.9 224.7, 796.0 223.2 L 796.0 232.0 L 56.0 232.0 Z" fill="url(#fill)"/>
+<path d="M 56.0 205.6 C 60.1 198.3, 72.4 170.4, 80.7 161.6 C 88.9 152.8, 97.1 146.9, 105.3 152.8 C 113.6 158.7, 121.8 198.3, 130.0 196.8 C 138.2 195.3, 146.4 148.4, 154.7 144.0 C 162.9 139.6, 171.1 166.0, 179.3 170.4 C 187.6 174.8, 195.8 167.5, 204.0 170.4 C 212.2 173.3, 220.4 185.1, 228.7 188.0 C 236.9 190.9, 245.1 196.8, 253.3 188.0 C 261.6 179.2, 269.8 139.6, 278.0 135.2 C 286.2 130.8, 294.4 163.1, 302.7 161.6 C 310.9 160.1, 319.1 116.1, 327.3 126.4 C 335.6 136.7, 343.8 214.4, 352.0 223.2 C 360.2 232.0, 368.4 186.5, 376.7 179.2 C 384.9 171.9, 393.1 186.5, 401.3 179.2 C 409.6 171.9, 417.8 135.2, 426.0 135.2 C 434.2 135.2, 442.4 177.7, 450.7 179.2 C 458.9 180.7, 467.1 155.7, 475.3 144.0 C 483.6 132.3, 491.8 108.8, 500.0 108.8 C 508.2 108.8, 516.4 138.1, 524.7 144.0 C 532.9 149.9, 541.1 144.0, 549.3 144.0 C 557.6 144.0, 565.8 138.1, 574.0 144.0 C 582.2 149.9, 590.4 173.3, 598.7 179.2 C 606.9 185.1, 615.1 177.7, 623.3 179.2 C 631.6 180.7, 639.8 195.3, 648.0 188.0 C 656.2 180.7, 664.4 161.6, 672.7 135.2 C 680.9 108.8, 689.1 23.7, 697.3 29.6 C 705.6 35.5, 713.8 148.4, 722.0 170.4 C 730.2 192.4, 738.4 151.3, 746.7 161.6 C 754.9 171.9, 763.1 221.7, 771.3 232.0 C 779.6 242.3, 791.9 224.7, 796.0 223.2" fill="none" stroke="#7AA2F7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="56.0" cy="205.6" r="3.2" fill="#BB9AF7"/>
+<circle cx="80.7" cy="161.6" r="3.2" fill="#BB9AF7"/>
+<circle cx="105.3" cy="152.8" r="3.2" fill="#BB9AF7"/>
+<circle cx="130.0" cy="196.8" r="3.2" fill="#BB9AF7"/>
+<circle cx="154.7" cy="144.0" r="3.2" fill="#BB9AF7"/>
+<circle cx="179.3" cy="170.4" r="3.2" fill="#BB9AF7"/>
+<circle cx="204.0" cy="170.4" r="3.2" fill="#BB9AF7"/>
+<circle cx="228.7" cy="188.0" r="3.2" fill="#BB9AF7"/>
+<circle cx="253.3" cy="188.0" r="3.2" fill="#BB9AF7"/>
+<circle cx="278.0" cy="135.2" r="3.2" fill="#BB9AF7"/>
+<circle cx="302.7" cy="161.6" r="3.2" fill="#BB9AF7"/>
+<circle cx="327.3" cy="126.4" r="3.2" fill="#BB9AF7"/>
+<circle cx="352.0" cy="223.2" r="3.2" fill="#BB9AF7"/>
+<circle cx="376.7" cy="179.2" r="3.2" fill="#BB9AF7"/>
+<circle cx="401.3" cy="179.2" r="3.2" fill="#BB9AF7"/>
+<circle cx="426.0" cy="135.2" r="3.2" fill="#BB9AF7"/>
+<circle cx="450.7" cy="179.2" r="3.2" fill="#BB9AF7"/>
+<circle cx="475.3" cy="144.0" r="3.2" fill="#BB9AF7"/>
+<circle cx="500.0" cy="108.8" r="3.2" fill="#BB9AF7"/>
+<circle cx="524.7" cy="144.0" r="3.2" fill="#BB9AF7"/>
+<circle cx="549.3" cy="144.0" r="3.2" fill="#BB9AF7"/>
+<circle cx="574.0" cy="144.0" r="3.2" fill="#BB9AF7"/>
+<circle cx="598.7" cy="179.2" r="3.2" fill="#BB9AF7"/>
+<circle cx="623.3" cy="179.2" r="3.2" fill="#BB9AF7"/>
+<circle cx="648.0" cy="188.0" r="3.2" fill="#BB9AF7"/>
+<circle cx="672.7" cy="135.2" r="3.2" fill="#BB9AF7"/>
+<circle cx="697.3" cy="29.6" r="3.2" fill="#BB9AF7"/>
+<text x="697.3" y="19.6" text-anchor="middle" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11" font-weight="600" fill="#9ECE6A">23</text>
+<circle cx="722.0" cy="170.4" r="3.2" fill="#BB9AF7"/>
+<circle cx="746.7" cy="161.6" r="3.2" fill="#BB9AF7"/>
+<circle cx="796.0" cy="223.2" r="3.2" fill="#BB9AF7"/>
+<text x="56.0" y="254" text-anchor="middle" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11" fill="#565F89">26 Nov</text>
+<text x="179.3" y="254" text-anchor="middle" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11" fill="#565F89">01 Dec</text>
+<text x="302.7" y="254" text-anchor="middle" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11" fill="#565F89">06 Dec</text>
+<text x="426.0" y="254" text-anchor="middle" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11" fill="#565F89">11 Dec</text>
+<text x="549.3" y="254" text-anchor="middle" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11" fill="#565F89">16 Dec</text>
+<text x="672.7" y="254" text-anchor="middle" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11" fill="#565F89">21 Dec</text>
+<text x="796.0" y="254" text-anchor="middle" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11" fill="#565F89">26 Dec</text>
+<text x="56" y="30" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="16" font-weight="700" fill="#7AA2F7">Melinh0&apos;s GitHub Activity</text>
+<text x="56" y="47" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11.5" fill="#565F89">Last 31 days &#183; 240 contributions &#183; 30 active days &#183; peak 23</text>
+</svg>
